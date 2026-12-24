@@ -68,15 +68,15 @@ export const state = {
   handledDeepLink: false,
 
   apkInfo: {
-    versionName: "12.17.0",
-    versionCode: 141,
+    versionName: "12.18.0",
+    versionCode: 142,
     fileSizeMb: 94.0,
-    releaseDate: "2026-12-16",
-    apkName: "SocialIndia-v12.17.0-code141.apk",
+    releaseDate: "2026-12-24",
+    apkName: "SocialIndia-v12.18.0-code142.apk",
     downloadUrl: "https://github.com/abhinandanqe/Socialindia.app/releases/latest",
     releasePageUrl: "https://github.com/abhinandanqe/Socialindia.app/releases",
     popupBannerUrl: "",
-    notes: "• Latest Social India release with Play Store optimization, multi-Drive storage & full Instagram-style UI"
+    notes: "• Social India v12.18.0 (Build 142) — smooth Reels & Home performance, bug fixes & GitHub auto-update sync"
   }
 };
 

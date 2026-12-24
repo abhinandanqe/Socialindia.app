@@ -20,8 +20,8 @@ android {
     applicationId = "com.socialindia"
     minSdk = 26
     targetSdk = 35
-    versionCode = 141
-    versionName = "12.17.0"
+    versionCode = 142
+    versionName = "12.18.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     manifestPlaceholders["MAPS_API_KEY"] = ""

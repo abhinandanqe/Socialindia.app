@@ -28,8 +28,8 @@ object BuildConfig {
 
     fun getOptionalField(name: String): String = strField(name, "")
 
-    val VERSION_CODE: Int get() = intField("VERSION_CODE", 141)
-    val VERSION_NAME: String get() = strField("VERSION_NAME", "12.17.0")
+    val VERSION_CODE: Int get() = intField("VERSION_CODE", 142)
+    val VERSION_NAME: String get() = strField("VERSION_NAME", "12.18.0")
 
     val CLOUDINARY_API_KEY: String get() = strField("CLOUDINARY_API_KEY")
     val CLOUDINARY_API_SECRET: String get() = strField("CLOUDINARY_API_SECRET")

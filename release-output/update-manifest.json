@@ -1,12 +1,12 @@
 {
-  "versionCode": 141,
-  "versionName": "12.17.0",
+  "versionCode": 142,
+  "versionName": "12.18.0",
   "releaseDate": "2026-12-24",
   "mandatory": false,
   "popupEnabled": true,
   "fileSizeMb": 94.0,
-  "apkAssetName": "SocialIndia-v12.17.0-code141.apk",
+  "apkAssetName": "SocialIndia-v12.18.0-code142.apk",
   "githubRepo": "abhinandanqe/Socialindia.app",
-  "updateMessage": "Social India v12.17.0 is now available! Update automatically to get the latest features.",
-  "notes": "\u2022 Social India v12.17.0 (Build 141) official APK update\n\u2022 Smoothness, bug fixes, and GitHub auto-update sync\n\u2022 Stability and performance improvements"
+  "updateMessage": "Social India v12.18.0 is now available! Update automatically to get the latest features.",
+  "notes": "\u2022 Social India v12.18.0 (Build 142) official APK update\n\u2022 Smoothness, bug fixes, and GitHub auto-update sync\n\u2022 Stability and performance improvements"
 }
